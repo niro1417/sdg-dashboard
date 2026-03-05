@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>SDG Progress Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>SDG Progress Tracking Dashboard</h1>
+
+<p>Team Woodlands – Sri Sairam Engineering College</p>
+
+</header>
+
+
+<div class="container">
+
+<div class="card">
+
+<h2>SDG Progress</h2>
+
+<canvas id="sdgChart"></canvas>
+
+</div>
+
+
+<div class="card">
+
+<h2>Upload GPS Photo</h2>
+
+<input type="file" id="photoUpload">
+
+<button onclick="getLocation()">Capture GPS</button>
+
+<p id="location"></p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Uploaded Evidence</h2>
+
+<div id="gallery"></div>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
